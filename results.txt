@@ -1,0 +1,23 @@
+Wisconsin Diagnostic Breast Cancer: 569 tumours, 30 features
+  malignant=212, benign=357
+
+Plain classifier accuracy (mean of 200 random splits): 0.972
+Malignant tumours silently misclassified per split: 3.46
+
+Target coverage: 98%
+Split conformal:
+  coverage               0.993 ± 0.010
+  avg_set_size           1.221 ± 0.184
+  deferred_rate          0.221 ± 0.184
+  empty_rate             0.000 ± 0.001
+  coverage_malignant     0.982 ± 0.025
+  coverage_benign        1.000 ± 0.002
+
+Class-conditional conformal:
+  coverage               0.986 ± 0.015
+  avg_set_size           1.142 ± 0.135
+  deferred_rate          0.143 ± 0.133
+  empty_rate             0.001 ± 0.006
+  coverage_malignant     0.981 ± 0.026
+  coverage_benign        0.989 ± 0.018
+
